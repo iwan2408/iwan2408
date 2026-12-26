@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+<title>MARii PAKAR 2026 Most Innovative Project (Operational Excellence) Award</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#142C49"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#FBE5A0"/><stop offset="1" stop-color="#B8860B"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="278" rx="17" fill="url(#bg)" stroke="#B8860B"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<text x="450" y="31" font-size="13" font-weight="bold" fill="#E3BD68" letter-spacing="2">MARii · PAKAR 2026 · INDUSTRY RECOGNITION</text>
+<text x="450" y="70" font-size="31" font-weight="bold" fill="#FFFFFF">MOST INNOVATIVE PROJECT</text>
+<text x="450" y="96" font-size="17" fill="#B5C7DB">Operational Excellence Award</text>
+<rect x="24" y="119" width="268" height="112" rx="11" fill="#101E30" stroke="#304967"/>
+<rect x="316" y="119" width="268" height="112" rx="11" fill="#101E30" stroke="#304967"/>
+<rect x="608" y="119" width="268" height="112" rx="11" fill="#29271E" stroke="#B8860B"/>
+<text x="158" y="173" font-size="39" font-weight="bold" fill="#74B5FF">2026</text>
+<text x="158" y="203" font-size="13" font-weight="bold" fill="#E2E8F0">AWARD YEAR</text>
+<text x="450" y="173" font-size="39" font-weight="bold" fill="#74B5FF">26</text>
+<text x="450" y="203" font-size="13" font-weight="bold" fill="#E2E8F0">PARTICIPATING COMPANIES</text>
+<text x="742" y="173" font-size="35" font-weight="bold" fill="url(#gold)">WINNER</text>
+<text x="742" y="203" font-size="13" font-weight="bold" fill="#E3BD68">OPERATIONAL EXCELLENCE</text>
+<text x="450" y="260" font-size="12" fill="#B5C7DB">SMART MANUFACTURING · INDUSTRY 4.0 · DIGITAL INNOVATION</text>
+</g></svg>
