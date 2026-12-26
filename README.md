@@ -98,8 +98,27 @@ My involvement extends across the complete application lifecycle, from requireme
 <sub>PAKAR 2026 Final Presentation & Closing Ceremony</sub>
 
 </div>
+<div align="center">
 
-Represented **Oriental Metal Industries (M) Sdn Bhd** in the **PAKAR 2026 Coaching and Mentoring Project**, organized by the **Malaysia Automotive, Robotics and IoT Institute (MARii)**. Competing alongside **25 other vendor companies**, our internal innovation project received the **Most Innovative Project (Operational Excellence) Award**.
+<h3>MIFC Operations Intelligence</h3>
+
+<b>Smart Manufacturing · Industry 4.0</b>
+
+<br><br>
+
+<img src="./assets/mifc-dashboard.jpg" width="100%" alt="MIFC Operations Intelligence Dashboard" />
+
+<br>
+
+<sub>Manufacturing Operations Intelligence Dashboard · Portfolio Preview</sub>
+
+<br><br>
+
+</div>
+
+Represented Oriental Metal Industries (M) Sdn Bhd in the PAKAR 2026 Coaching and Mentoring Project, organized by the Malaysia Automotive, Robotics and IoT Institute (MARii).
+Among 25 participating vendor companies, our internal digital innovation project received the Most Innovative Project (Operational Excellence) Award, recognizing innovation in manufacturing digitalization and operational excellence.
+
 
 ### Award-Winning Innovation · MIFC
 
