@@ -83,6 +83,55 @@ My involvement extends across the complete application lifecycle, from requireme
 
 ---
 
+## Professional Achievements & Recognition
+
+<div align="center">
+
+<img src="./assets/marii-achievement.svg" width="100%" alt="MARii PAKAR 2026 Most Innovative Project (Operational Excellence) Award winner, competing alongside 25 other vendor companies" />
+
+<br><br>
+
+<img src="./assets/marii-award-2026.jpg" width="65%" alt="PAKAR 2026 award presentation" />
+
+<br>
+
+<sub>PAKAR 2026 Final Presentation & Closing Ceremony</sub>
+
+</div>
+
+Represented **Oriental Metal Industries (M) Sdn Bhd** in the **PAKAR 2026 Coaching and Mentoring Project**, organized by the **Malaysia Automotive, Robotics and IoT Institute (MARii)**. Competing alongside **25 other vendor companies**, our internal innovation project received the **Most Innovative Project (Operational Excellence) Award**.
+
+### Award-Winning Innovation · MIFC
+
+**Material Information Flow Chart | Smart Manufacturing & Operations Intelligence**
+
+Developed from the ground up to address real manufacturing challenges, MIFC integrates operational monitoring, material flow visibility and structured production workflows.
+
+<!-- Optional: upload an approved, sanitized dashboard as assets/mifc-dashboard.png, then uncomment the image below.
+<img src="./assets/mifc-dashboard.png" width="100%" alt="MIFC Operations Intelligence demonstration dashboard" />
+-->
+
+- Centralized production and delivery monitoring
+- Finished goods stock visibility and stock warning alerts
+- Digital CheckSheet workflow monitoring
+- Just-in-Time (JIT) and Kanban process support
+
+**My Contribution:** Identifying operational problems, designing and developing the full system from scratch, and supporting implementation.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/SMART_MANUFACTURING-0969DA?style=for-the-badge&amp;labelColor=0D1117" alt="Smart Manufacturing" />
+<img src="https://img.shields.io/badge/INDUSTRY_4.0-0969DA?style=for-the-badge&amp;labelColor=0D1117" alt="Industry 4.0" />
+<img src="https://img.shields.io/badge/OPERATIONAL_EXCELLENCE-B8860B?style=for-the-badge&amp;labelColor=0D1117" alt="Operational Excellence" />
+
+</div>
+
+Special appreciation to MARii for the coaching and mentoring support, and to the management and project team of Oriental Metal Industries (M) Sdn Bhd for their trust and collaboration.
+
+<br>
+
+---
+
 ## Core Technology
 
 <div align="center">
@@ -101,7 +150,6 @@ My involvement extends across the complete application lifecycle, from requireme
 
 <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white">
 <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white">
-<img src="https://img.shields.io/badge/Dynamics_365-002050?style=for-the-badge&logo=dynamics365&logoColor=white">
 <img src="https://img.shields.io/badge/Plesk-52BBE6?style=for-the-badge&logo=plesk&logoColor=white">
 
 </div>
@@ -335,7 +383,7 @@ Maintenance
 
 <br>
 
-> **Portfolio Notice**  
+> **Portfolio Notice** 
 > The projects shown in this portfolio include proprietary internal business applications. Production source code, credentials, employee information, confidential company data, and internal infrastructure details are intentionally excluded.
 
 <br>
